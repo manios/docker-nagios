@@ -4,7 +4,7 @@
 
 # https://www.docker.com/blog/docker-arm-virtual-meetup-multi-arch-with-buildx/
 
-FROM alpine:3.24 AS builder-base
+FROM alpine:3.25 AS builder-base
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
@@ -18,7 +18,7 @@ ENV NAGIOS_HOME=/opt/nagios \
     NAGIOS_FQDN=nagios.example.com \
     NAGIOSADMIN_USER=nagiosadmin \
     NAGIOSADMIN_PASS=nagios \
-    NAGIOS_VERSION=4.5.14 \
+    NAGIOS_VERSION=4.5.15 \
     NAGIOS_PLUGINS_VERSION=2.5 \
     NRPE_VERSION=4.2.0 \
     APACHE_LOCK_DIR=/var/run \
@@ -190,7 +190,7 @@ LABEL name="Nagios" \
       nrpeVersion=$NRPE_VERSION \
       homepage="https://www.nagios.com/" \
       maintainer="Christos Manios <maniopaido@gmail.com>" \
-      build="38" \
+      build="39-snapshot" \
       org.opencontainers.image.title="Nagios" \
       org.opencontainers.image.description="Nagios, the Industry Standard In IT Infrastructure Monitoring" \
       org.opencontainers.image.vendor="Nagios" \
