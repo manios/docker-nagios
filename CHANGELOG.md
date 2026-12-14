@@ -11,6 +11,10 @@ This Docker image contains more than one software (Nagios, Nagios plugins, NRPE,
 * Alpine:
     * 3.25.0: `amd64`, `i386`, `arm64`,`arm/v6`, `arm/v7`
 
+### Features
+
+* Upgrade to Nagios Core `4.5.15`. ([#106](https://github.com/manios/docker-nagios/issues/106))
+
 ## Build 38 (2026-10-23)
 
 * Nagios core: v4.5.14
