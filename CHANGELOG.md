@@ -3,6 +3,14 @@
 
 This Docker image contains more than one software (Nagios, Nagios plugins, NRPE, Apache HTTPD, etc.) with different versions. Hence we decided to name the releases with the naming `Build - <number>` which will have an incremental unsigned integer. In this document we will describe the contents of every image in every build.
 
+## Build 39 (2026-12-14)
+
+* Nagios core: v4.5.15
+* Nagios plugins: v2.5.0
+* NRPE: 4.2.0
+* Alpine:
+    * 3.25.0: `amd64`, `i386`, `arm64`,`arm/v6`, `arm/v7`
+
 ## Build 38 (2026-10-23)
 
 * Nagios core: v4.5.14
